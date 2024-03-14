@@ -1,0 +1,50 @@
+[campaign]
+experiment=hypot
+poms_role=analysis
+name=dd_sample_campaign_1
+data_handling_service=data_dispatcher
+state=Active
+campaign_keywords={}
+campaign_stage_list=dd_sample_campaign_stage_1
+
+[campaign_defaults]
+vo_role=Analysis
+software_version=v07_07_03_01
+sam_dataset_or_split_data=None
+data_dispatcher_dataset_query=None
+data_dispatcher_project_id=None
+data_handling_service=data_dispatcher
+cs_split_type=drainingn(10)
+default_clear_cronjob=True
+completion_type=complete
+completion_pct=100
+param_overrides=[["-Oglobal.proxy=", "$X509_USER_PROXY"]]
+test_param_overrides=[]
+merge_overrides=False
+login_setup=dd_local_fife_new
+job_type=dd_sample_job_type_local-latest:1
+stage_type=regular
+output_ancestor_depth=1
+
+[campaign_stage dd_sample_campaign_stage_1]
+software_version=v09_58_02d00
+output_ancestor_depth=1
+cs_split_type=drainingn(5)
+data_dispatcher_dataset_query=files from poms_samples:gen15
+data_dispatcher_project_id=None
+completion_pct=100.0
+merge_overrides=False
+stage_type=test
+default_clear_cronjob=False
+
+[login_setup dd_local_fife_new]
+host=fermicloud210.fnal.gov
+account=ltrestka
+setup=export X509_USER_PROXY=/tmp/x509up_voms_hypot_Analysis_ltrestka; export IFDH_DEBUG=1; source setup_poms.sh
+
+[job_type dd_sample_job_type_local-latest:1]
+launch_script=/home/ltrestka/fife_utils/bin/fife_launch
+parameters=[["-c", " /home/ltrestka/dd_testing/sample_campaign1/sample_poms_dd_campaign_1.cfg"]]
+output_file_patterns=%txt
+recoveries = []
+

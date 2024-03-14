@@ -1,3 +1,13 @@
+---
+layout: page
+title: POMS Overview
+kramdown:
+  gfm_quirks: [paragraph_end]
+author: "Marc Mengel"
+---
+
+* TOC
+{:toc}
 
 
 The *Production Operations Management System* (POMS) is a project designed to provide  a service to assist production teams and analysis groups of experiments in their MC production and DATA processing. As the quantity of data originated by the running experiments greatly increases, the ability of simplifying the steps in data processing and management has become more and more appealing to the users.
@@ -7,19 +17,20 @@ The ultimate goal is the most efficient utilization of all computing resources a
 
 POMS runs behind a web service interface that provides both interactive pages to the users, and a REST interfaces to scripts that interact with it. This means that experiments can use POMS through their web browser to configure and run their production code, or they can use the poms_client and poms_jobsub_wrapper tools to submit jobs through a command line and have POMS tracking, debugging and monitoring them.
 
+---
 
 
 
 
-## [POMS User Documentation](:/user_documentation)
+## [POMS User Documentation]({{ site.url }}/docs/user_documentation)
 
 For the full documentation please refer to
 
-* [POMS User Documentation](:/user_documentation)
-* [Campaign Editor](:/gui_workflow_editor_user_guide)
-* [POMS Client Documentation](:/client_documentation)
-* [Release Notes](:/release_notes)
-* [Release v4.0.0 Backward Compatibility - What You need to know](:/backwards_compatibility)
+* [POMS User Documentation]({{ site.url }}/docs/user_documentation)
+* [Campaign Editor]({{ site.url }}/docs/gui_workflow_editor_user_guide)
+* [POMS Client Documentation]({{ site.url }}/docs/client_documentation)
+* [Release Notes]({{ site.url }}/docs/release_notes)
+* [Release v4.0.0 Backward Compatibility - What You need to know]({{ site.url }}/docs/backwards_compatibility)
 
 POMS is interfaced to the following systems:
 
@@ -30,18 +41,23 @@ POMS is interfaced to the following systems:
 
 ----
 
-The production instance of POMS is at: [https://poms.fnal.gov](https://poms.fnal.gov/)
+The production instance of POMS is at: [https://pomsgpvm01.fnal.gov](https://pomsgpvm01.fnal.gov/)
 
 If new to computing at Fermilab, please read: FIFE Wiki page: ["Welcome New Computing Users"](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Welcome_New_Computing_Users)
 
 Users' mailing list : poms_announce@fnal.gov
 
-----
+---
 
-
-## [POMS Internals](:/internals)
+{% unless page.is_github %}
+## [POMS Internals]({{ site.url }}/docs/internals)
 
 * This is only intended for developer audience
+{% endunless %}
 
-## [Frequently Asked Questions](:/frequently_asked_questions)
- 
+## [Frequently Asked Questions]({{ site.url }}/docs/frequently_asked_questions)
+
+<br>
+
+----
+For anything not covered within this documentation, please feel free to reach out to the [POMS Admin](mailto:ltrestka@fnal.gov)
