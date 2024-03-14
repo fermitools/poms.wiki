@@ -4,15 +4,15 @@ In order to submit and monitor your campaigns through POMS, you will need to do 
 
 For compose a launch template you need to click on Compose Launch template (look image below). This template can be reused and re-edit later. You can re-use, clone, and modify for different campaigns. So you can use the same template for different processing campaigns. As a user, you choose your experiment and push the bottom "add" in order to create a new template. Those are also useful for other members of the experiment.
 
-![POMSMenuComposeLaunch.png]({{ site.url }}/docs/images/POMSMenuComposeLaunch.png)
+![POMSMenuComposeLaunch.png](https://github.com/fermitools/poms/wiki/images/POMSMenuComposeLaunch.png)
 
 For this example, we would like to copy a previous template clicking on the icon shown by the red arrow.
 
-![LaunchTemplatewitharrow.png]({{ site.url }}/docs/images/LaunchTemplatewitharrow.png)
+![LaunchTemplatewitharrow.png](https://github.com/fermitools/poms/wiki/images/LaunchTemplatewitharrow.png)
 
 Then you will have the chance to edit the template.
 
-![LaunchTemplateEdit.png]({{ site.url }}/docs/images/LaunchTemplateEdit.png)
+![LaunchTemplateEdit.png](https://github.com/fermitools/poms/wiki/images/LaunchTemplateEdit.png)
 
 **Name:** Define the name of your template (MonteCarlo)  
 **Host:** Define the interactive node or machine you are going to use to launch your jobs. e.g. dunegpvm01  
@@ -20,15 +20,15 @@ Then you will have the chance to edit the template.
 **Setup:** You define the environment variable, setups, or scripts that you usually setup on your own machine
 
 #### Compose Job Type (campaign definition):
-![ComposeJobType.png]({{ site.url }}/docs/images/ComposeJobType.png)
+![ComposeJobType.png](https://github.com/fermitools/poms/wiki/images/ComposeJobType.png)
 
 After you fill the job type format, you can re-use, clone, and modify for different campaigns. Those are also useful for other members of the experiment.
 
-![JobTypes.png]({{ site.url }}/docs/images/JobTypes.png)
+![JobTypes.png](https://github.com/fermitools/poms/wiki/images/JobTypes.png)
 
 You can copy the Job Type (template) in the same way it was done for the previous stage (clicking the icon)
 
-![CampaignDefinitionEditor.png]({{ site.url }}/docs/images/CampaignDefinitionEditor.png)
+![CampaignDefinitionEditor.png](https://github.com/fermitools/poms/wiki/images/CampaignDefinitionEditor.png)
 
 **Name:** A name that describes the kind of campaign you are running.  
 **Output file patterns:** The output pattern you are interested in your campaign (eg. %.root)  
@@ -37,15 +37,15 @@ You can copy the Job Type (template) in the same way it was done for the previou
 **Recovery Launches:** This field defines your recovery launches in case needed.
 
 #### Compose the campaign layer:
-![ComposeCampaignStage.png]({{ site.url }}/docs/images/ComposeCampaignStage.png)
+![ComposeCampaignStage.png](https://github.com/fermitools/poms/wiki/images/ComposeCampaignStage.png)
 
 This layer defines your specific campaign (related with a specific production task), in this step you use the launch template and the job type define in the previous steps (or you can use an existing one). Then you can copy one of the campaigns forms and edit it for your own campaign.
 
-![campaignStages.png]({{ site.url }}/docs/images/campaignStages.png)
+![campaignStages.png](https://github.com/fermitools/poms/wiki/images/campaignStages.png)
 
 You can edit the fields, there you will pick a launch template and a Job Type.
 
-![CampaignStageEditor.png]({{ site.url }}/docs/images/CampaignStageEditor.png)
+![CampaignStageEditor.png](https://github.com/fermitools/poms/wiki/images/CampaignStageEditor.png)
 
 **Name of the campaign:** A name that describes your campaign properly
 **VO role:** The role in the VO (eg. analysis, production)  

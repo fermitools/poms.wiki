@@ -6,25 +6,25 @@ In order to open a request, users may go to the SNOW ticket portal:
 
 At the web portal, you need to authenticate providing your service credential.
 
-![loginSession.png]({{ site.url }}/docs/images/loginSession.png)
+![loginSession.png](https://github.com/fermitools/poms/wiki/images/loginSession.png)
 
 ### Step 2.
 
 Then in the left menu, the option Scientific Computing Services may be selected.
 
-![LeftMeny1.2.png]({{ site.url }}/docs/images/LeftMeny1.2.png)
+![LeftMeny1.2.png](https://github.com/fermitools/poms/wiki/images/LeftMeny1.2.png)
 
 ### Step 3.
 
 After, you should scroll in the right menu until you find Scientific Production Service and you may select POMS.
 
-![POMS3.2.png]({{ site.url }}/docs/images/POMS3.2.png)
+![POMS3.2.png](https://github.com/fermitools/poms/wiki/images/POMS3.2.png)
 
 ### Step 4.
 
 Then, the portal will present a description of the service, at the right, you may find the Get Help menu. In this box, users may choose the option Submit a request to service providers
 
-![POMS4.2.png]({{ site.url }}/docs/images/POMS4.2.png)
+![POMS4.2.png](https://github.com/fermitools/poms/wiki/images/POMS4.2.png)
 
 ### Step 5.
 
@@ -37,5 +37,5 @@ Finally, you may fill the form. Please, try to describe in detail your request.
 Enter a short description of your request:** Short description of **your request  
 **Please enter the details of your request here:** Detailed description of your request.
 
-![POMS5.png]({{ site.url }}/docs/images/POMS5.png)
+![POMS5.png](https://github.com/fermitools/poms/wiki/images/POMS5.png)
 

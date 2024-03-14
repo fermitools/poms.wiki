@@ -1,6 +1,6 @@
 This page shows the current active campaigns and a table of job statistics for each one:
 
-![campaigns_page.png]({{ site.url }}/docs/images/campaigns_page.png)
+![campaigns_page.png](https://github.com/fermitools/poms/wiki/images/campaigns_page.png)
 
 On the left are the experiment and campaign name, then a summary of active jobs at the
 end of the time window shown, and then a summary of jobs completed in the time window

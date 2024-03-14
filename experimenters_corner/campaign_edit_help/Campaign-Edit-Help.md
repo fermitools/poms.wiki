@@ -26,7 +26,7 @@ it can then use the software version, filename patterns, and parentage to define
 Dataset this campaign layer will process. If this campaign is only ever run as a later stage in a workflow, this is ignored.
 
 ##### Dataset Split Type
-See [Dataset Split Types]({{ site.url }}/docs/experimenters_corner/dataset_split_types) for details.
+See [Dataset Split Types](https://github.com/fermitools/poms/wiki/experimenters_corner/dataset_split_types) for details.
 
 ##### Completion Type
 You can specify either
@@ -41,7 +41,7 @@ This lets you specify a percentage of either jobs or files to allow a workflow t
 ##### Parameter Overrides
 This edit icon pops up a window that lets you add or override parameters to your Job Type's launch command by specifying key, value pairs that will be concatenated and put on the command line, with a space inserted between the key and value if the "space" option is checked. Note that matching keys replace matching keys from similar parameter lists in the Job Type.
 
-Note that the values in the Parameter Overrides will have [Variable Substitution]({{ site.url }}/docs/internals/variable_substitution)  performed on them
+Note that the values in the Parameter Overrides will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution)  performed on them
 
 ##### Depends On
 

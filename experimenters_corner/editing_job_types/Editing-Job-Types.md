@@ -24,4 +24,4 @@ A database-'like' , percent sign wildcard, file pattern that matches your output
 
 #### Launch Script
 
-The commands you will run to launch a job of this type. This will have [Variable Substitution]({{ site.url }}/docs/internals/variable_substitution)  performed.
+The commands you will run to launch a job of this type. This will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution)  performed.

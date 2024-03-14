@@ -25,4 +25,4 @@ Account name
 
 ##### Setup
 
-A set of shell commands setting up the environment for campaign to run. This will have [Variable Substitution]({{ site.url }}/docs/internals/variable_substitution)   performed.
+A set of shell commands setting up the environment for campaign to run. This will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution)   performed.

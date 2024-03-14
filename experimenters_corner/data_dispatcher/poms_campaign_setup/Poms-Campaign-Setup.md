@@ -41,7 +41,7 @@ Historically, campaigns in POMS have been configured to run exclusively on SAM. 
 		* Click Save
 
 	<center>
-		<img name="Campaign_Editor_1" src="{{ site.url }}/docs/images/Campaign_Editor_1.png">
+		<img name="Campaign_Editor_1" src="https://github.com/fermitools/poms/wiki/images/Campaign_Editor_1.png">
 		<label style="font-size: 12px;" for="Campaign_Editor_1">
 			<br>
 			<b>Figure 1</b>: Campaign Editor, note the dropdown menu next to <i>data_handling_service</i>
@@ -59,7 +59,7 @@ Historically, campaigns in POMS have been configured to run exclusively on SAM. 
 	> * A new *data_dispatcher_project_id* exists and takes a numerical value, which is used as the project id for each submission for this stage.
 
 	<center>
-		<img name="Campaign_Editor_2" src="{{ site.url }}/docs/images/Campaign_Editor_2.png">
+		<img name="Campaign_Editor_2" src="https://github.com/fermitools/poms/wiki/images/Campaign_Editor_2.png">
 		<label style="font-size: 12px;" for="Campaign_Editor_2">
 			<br>
 			<b>Figure 2</b>: Campaign Stage Editor, note the new fields: *data_dispatcher_dataset_query* and *data_dispatcher_project_id*

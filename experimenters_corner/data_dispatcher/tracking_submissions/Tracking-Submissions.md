@@ -21,7 +21,7 @@ However, while the UI maintains a semblance of the former system, there are some
 		* Additionally, a flag is associated with failed files to indicate whether a retry is feasible. However, the retry control does not reside with POMS.
 
 	<center>
-		<img name="file_stats_submission_details" src="{{ site.url }}/docs/images/file_stats_submission_details.png">
+		<img name="file_stats_submission_details" src="https://github.com/fermitools/poms/wiki/images/file_stats_submission_details.png">
 		<label style="font-size: 12px; margin-bottom: 20px;" for="file_stats_submission_details">
 			<b>Figure 4</b>: Submission Details * File Stats: This picture gives an example of a new project that has not yet begun processing. Note that this project would likely fail because the files defined in the dataset do not include replicas * which is an indicator that they cannot be located in the designated RSE (Not shown).
 			<br>
@@ -32,7 +32,7 @@ However, while the UI maintains a semblance of the former system, there are some
 * A new column has been introduced in the grid below to indicate the Data Handling Service utilized for the submission—either SAM or Data Dispatcher.
 * The Status fields (both History and Current) have been updated to reflect one of three states: "Created", "Completed", or "Completed with failures". Unlike with SAM, POMS doesn't interface with FERRY to ascertain submission statuses when Data Dispatcher is in play. Instead, the real-time tracking of these statuses is enabled, as depicted in Figure 3.
 	<center>
-		<img name="campaign_stage_submissions" src="{{ site.url }}/docs/images/campaign_stage_submissions.png">
+		<img name="campaign_stage_submissions" src="https://github.com/fermitools/poms/wiki/images/campaign_stage_submissions.png">
 		<label style="font-size: 12px; margin-bottom: 20px;" for="campaign_stage_submissions">
 			<b>Figure 5</b>: Campaign Stage Submissions: This picture gives an example campaign stage that had been submitted several times.
 			<br>
@@ -44,7 +44,7 @@ However, while the UI maintains a semblance of the former system, there are some
 	* Initiating a campaign stage submission that is defined through a dataset query will engender a new data dispatcher project, encompassing the same files but in an 'initial' state.
 	* An alternative method to simulate a "relaunch" is by updating the "data_dispatcher_project_id" field within the GUI editor, ensuring submissions are always tied to the specified project id.
 	<center>
-		<img name="submission_details" src="{{ site.url }}/docs/images/submission_details.png">
+		<img name="submission_details" src="https://github.com/fermitools/poms/wiki/images/submission_details.png">
 		<label style="font-size: 12px; margin-bottom: 20px;" for="submission_details">
 			<b>Figure 6</b>: Displays the Submission Details UI of a Data Dispatcher Campaign
 			<br>
@@ -54,7 +54,7 @@ However, while the UI maintains a semblance of the former system, there are some
 ### 4. Navigation to Metacat Webserver for File/Dataset Details
 * Upon clicking the links provided in the file stats (refer to Figure 4), you will be directed to your Metacat webserver where detailed information regarding the file/dataset is available.
 	<center>
-		<img name="files-link-to-metacat" src="{{ site.url }}/docs/images/files-link-to-metacat.png">
+		<img name="files-link-to-metacat" src="https://github.com/fermitools/poms/wiki/images/files-link-to-metacat.png">
 		<label style="font-size: 12px; margin-bottom: 20px;" for="files-link-to-metacat">
 			<b>Figure 6</b>: Metacat Webserver file details: Navigating here by clicking on any of the files returned in our file stat queries will display relevant metadata about the selected file.
 			<br>

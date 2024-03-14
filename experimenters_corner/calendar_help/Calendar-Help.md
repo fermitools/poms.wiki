@@ -8,22 +8,22 @@ If you prefer, you can also click on a SCHEDULED downtime to modify its values.
 
 The main purpose of this calendar is to help users triage their jobs.
 
-![overview.png]({{ site.url }}/docs/images/overview.png)
+![overview.png](https://github.com/fermitools/poms/wiki/images/overview.png)
 
 **Here is an overview of what the calendar looks like. You can curse through the month/week/day by using the left and right arrows that appear below the legend, dependent on the category (month/week/day) selected on the mid top right.**
 
-![create_1.png]({{ site.url }}/docs/images/create_1.png)
+![create_1.png](https://github.com/fermitools/poms/wiki/images/create_1.png)
 
 **Here we illustrate creating a scheduled downtime for May 5, 2016 by simply clicking on the day itself. A popup appears showing us a list of available services to create a scheduled downtime for. Go ahead and copy the one you want, and select "Close".**
 
-![create_2.png]({{ site.url }}/docs/images/create_2.png)
+![create_2.png](https://github.com/fermitools/poms/wiki/images/create_2.png)
 
 **Paste that value in the text field, and select "OK".**
 
-![create_3.png]({{ site.url }}/docs/images/create_3.png)
+![create_3.png](https://github.com/fermitools/poms/wiki/images/create_3.png)
 
 **Here you are getting the status of the update. If all went well, you should see an "Ok." message.**
 
-![create_4.png]({{ site.url }}/docs/images/create_4.png)
+![create_4.png](https://github.com/fermitools/poms/wiki/images/create_4.png)
 
 **We are now done, and can see our newly created scheduled downtime set for May 5, 2016.**

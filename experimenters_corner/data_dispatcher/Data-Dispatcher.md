@@ -26,7 +26,7 @@
 	* For transitioning to Data Dispatcher on POMS, reach out to the  [POMS Admin](mailto:ltrestka@fnal.gov) for onboarding your experiment/group.
 
 ## Instructions for Setting Up and Using Data Dispatcher on POMS:
- * [Environment Setup]({{ site.url }}/docs/experimenters_corner/data_dispatcher/environment_setup/index.html)
- * [Poms Campaign Setup]({{ site.url }}/docs/experimenters_corner/data_dispatcher/poms_campaign_setup/index.html)
- * [Split Types and Data Dispatcher Fields]({{ site.url }}/docs/experimenters_corner/data_dispatcher/split_types_and_data_dispatcher_fields/index.html)
- * [Tracking Submissions]({{ site.url }}/docs/experimenters_corner/data_dispatcher/tracking_submissions/index.html)
+ * [Environment Setup](https://github.com/fermitools/poms/wiki/experimenters_corner/data_dispatcher/environment_setup/index.html)
+ * [Poms Campaign Setup](https://github.com/fermitools/poms/wiki/experimenters_corner/data_dispatcher/poms_campaign_setup/index.html)
+ * [Split Types and Data Dispatcher Fields](https://github.com/fermitools/poms/wiki/experimenters_corner/data_dispatcher/split_types_and_data_dispatcher_fields/index.html)
+ * [Tracking Submissions](https://github.com/fermitools/poms/wiki/experimenters_corner/data_dispatcher/tracking_submissions/index.html)

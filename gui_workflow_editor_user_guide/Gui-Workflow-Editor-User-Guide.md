@@ -16,7 +16,7 @@ You can either:
 
 You should now be at a screen that looks like:
 
-![Campaign Editor]({{ site.url }}/docs/images/campaign_editor.png)
+![Campaign Editor](https://github.com/fermitools/poms/wiki/images/campaign_editor.png)
 
 You have
 

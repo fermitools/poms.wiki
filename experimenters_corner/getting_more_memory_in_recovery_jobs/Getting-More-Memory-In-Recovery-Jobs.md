@@ -28,29 +28,29 @@ You can, in your JobTypes, add recovery launches, and in particular you can add 
 
 * Opening the campaign in the GUI Campaign editor
 
-![a_r_s1.png]({{ site.url }}/docs/images/a_r_s1.png)
+![a_r_s1.png](https://github.com/fermitools/poms/wiki/images/a_r_s1.png)
 
 * double clicking on the job type
-![a_r_s2.png]({{ site.url }}/docs/images/a_r_s2.png)
+![a_r_s2.png](https://github.com/fermitools/poms/wiki/images/a_r_s2.png)
 
 * change the name (maybe add _with_mem_recovery)
 * click the Edit button next to Recoveries
 
-![a_r_s4.png]({{ site.url }}/docs/images/a_r_s4.png)
+![a_r_s4.png](https://github.com/fermitools/poms/wiki/images/a_r_s4.png)
 
 * pick proj_status for the recovery type
 * click the edit button on the right to edit the Param Overrides
 * in the param editor, set the override for submit.memory for fife_launch
 
-![a_r_s5.png]({{ site.url }}/docs/images/a_r_s5.png)
+![a_r_s5.png](https://github.com/fermitools/poms/wiki/images/a_r_s5.png)
 
 * Accept/OK in each popup
 
-![a_r_s6.png]({{ site.url }}/docs/images/a_r_s6.png)
-![a_r_s7.png]({{ site.url }}/docs/images/a_r_s7.png)
+![a_r_s6.png](https://github.com/fermitools/poms/wiki/images/a_r_s6.png)
+![a_r_s7.png](https://github.com/fermitools/poms/wiki/images/a_r_s7.png)
 
 * check stages that use that jobtype to get the new one, and press Done
 
-![a_r_s8.png]({{ site.url }}/docs/images/a_r_s8.png)
+![a_r_s8.png](https://github.com/fermitools/poms/wiki/images/a_r_s8.png)
 
 * press Save for the whole campaign.

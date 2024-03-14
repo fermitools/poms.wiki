@@ -56,7 +56,7 @@
             * *Orange: Reserved*
             * *Yellow: Initial*
         <center>
-            <img name="Data_Dispatcher_UI_1" src="{{ site.url }}/docs/images/dd_ui_1.png">
+            <img name="Data_Dispatcher_UI_1" src="https://github.com/fermitools/poms/wiki/images/dd_ui_1.png">
             <label style="font-size: 12px; margin-bottom: 20px;" for="Data_Dispatcher_UI_1">
                 <b>Figure 3</b>: Campaign Project Submission History :  This UI is available on the <i>data_dispatcher_overview</i>, <i>campaign_overview</i>, and <i>campaign_stage_info</i> pages.
                 <br>
