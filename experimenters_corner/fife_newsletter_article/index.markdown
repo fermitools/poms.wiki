@@ -1,9 +1,3 @@
----
-layout: page
-title: Fife Newsletter Article
----
-* TOC
-{:toc}
 POMS stands for "Production Operations Management System", and it was initially developed for the OPOS group to help them effectively manage job submissions for multiple experiments.
 
 Now we are working to make POMS into a tool that the experiments can use directly to help track their production computing. It:

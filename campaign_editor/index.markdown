@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Editor
----
-* TOC
-{:toc}
 ### Overview
 
 The Campaign Editor referred to in several places in the POMS Overview makes use of a dynamic visualization library called [vis.js](http://visjs.org/).  

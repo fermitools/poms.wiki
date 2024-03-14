@@ -1,10 +1,3 @@
----
-layout: page
-title: POMS Campaign_setup
----
-* TOC
-{:toc}
-
 Historically, campaigns in POMS have been configured to run exclusively on SAM. However, with some experiments transitioning to Data Dispatcher while others continue to utilize SAM, it's imperative for experimenters to specify the desired ***Data Handling Service*** for each campaign. By default, POMS is configured to operate with SAM, but this setting can be altered during the campaign creation or editing process as follows:
 ### By Campaign INI File 
 * #### Section: [campaign]

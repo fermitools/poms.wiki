@@ -1,15 +1,7 @@
----
-layout: page
-title: Release Notes
----
-* TOC
-{:toc}
 include_toc: true
 show_comments: false
 toc: true
----
-* TOC
-{:toc}
+
 ## v4_1_1
 ### Notable Features
 * Within a campaign, any stage can be configured to wait for approval  before being submitted.

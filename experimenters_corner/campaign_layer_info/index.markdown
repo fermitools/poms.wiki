@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Layer Info
----
-* TOC
-{:toc}
 To get the full features of POMS, when creating a CampaignLayer, you should have the following information and provide it to POMS, either in the CampaignLayerDefinition or in the CampaignLayer:
 
 * Name for the general type of CampaignLayer for the definition, and for this specific instance (i.e. MyExperimentMonteCarlo and MyExperimentMonteCarlo_v4_3_purple_events)

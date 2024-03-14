@@ -1,10 +1,3 @@
----
-layout: page
-title: Split Types and Data Dispatcher Fields
----
-* TOC
-{:toc}
-
 > Some of the split types in POMS are essentially [deprecated](#simple) due to the ability to utilize complex MQL queries to specify files within a project. However, split types will continue to work with Data Dispatcher the same as they do with SAM.
 * To utilize split-types for your campaign stages, you can set them up the same as you would with a SAM campaign. This can be done via ini file, or the campaign editor.
 * If using a split type, ensure that:

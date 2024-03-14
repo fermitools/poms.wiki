@@ -1,9 +1,3 @@
----
-layout: page
-title: Dashboard Help
----
-* TOC
-{:toc}
 This screen shows status of services, and has a ![menu1.png]({{ site.url }}/docs/images/menu1.png) menu to get elsewhere.
 
 The status display can be clicked open to see subcomponents:

@@ -1,9 +1,3 @@
----
-layout: page
-title: Submission Details Help
----
-* TOC
-{:toc}
 This page gives you pretty much all the available information about a given Submission.
 
 The top box gives you the internal Submission id number, the jobsub-job-id, and the name, id and link to the Campaign Stage and Campaign the submission is associated with.

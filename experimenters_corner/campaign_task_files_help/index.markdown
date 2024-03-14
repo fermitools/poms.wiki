@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Task Files Help
----
-* TOC
-{:toc}
 This is a table for the given time window (default 1 day) for the given campaign.  
 It shows each job submission, and counts of files handled by each. Each count  
 is a click through to show the list of files, and the SAM query to get the list.  

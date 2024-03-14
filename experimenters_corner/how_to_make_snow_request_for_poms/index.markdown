@@ -1,10 +1,3 @@
----
-layout: page
-title: How To Make Snow Request For Poms
----
-* TOC
-{:toc}
-
 
 In order to open a request, users may go to the SNOW ticket portal:
 *  [https://fermi.servicenowservices.com/](https://fermi.servicenowservices.com/)

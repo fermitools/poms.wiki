@@ -1,10 +1,3 @@
----
-layout: page
-title: Experimenter Guide
----
-* TOC
-{:toc}
-
 The user can find documentation about how to use the service, create their campaigns, launch templates, job types and launch jobs.
 
 * [How to use POMS]({{ site.url }}/docs/experimenters_corner/how_to_use_poms)

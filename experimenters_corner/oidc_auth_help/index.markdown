@@ -1,9 +1,3 @@
----
-layout: page
-title: Oidc Auth Help
----
-* TOC
-{:toc}
 **This is a feature that may come to fruition in a future poms release.**
 
 The basic use is for Analysis users to be able to acquire a vault token via the POMS webservice, rather than with the use of poms_client.

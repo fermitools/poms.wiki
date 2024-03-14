@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Layer Edit Help
----
-* TOC
-{:toc}
 This lets you edit particular campaigns layers.
 
 Initially you get a list of campaigns for the current experiment to choose from, or click "[+]Add".

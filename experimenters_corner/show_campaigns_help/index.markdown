@@ -1,9 +1,3 @@
----
-layout: page
-title: Show Campaigns Help
----
-* TOC
-{:toc}
 This page shows the current active campaigns and a table of job statistics for each one:
 
 ![campaigns_page.png]({{ site.url }}/docs/images/campaigns_page.png)

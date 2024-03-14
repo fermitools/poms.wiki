@@ -1,9 +1,3 @@
----
-layout: page
-title: "Client Documentation"
----
-* TOC
-{:toc}
 The following methods are available in the poms_client package. 
 
 This documentation reflects version v4_2_0 of poms_client for v4_2_0 of POMS.

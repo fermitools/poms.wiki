@@ -1,10 +1,3 @@
----
-layout: page
-title: Frequently Asked Questions
----
-* TOC
-{:toc}
-
 *How can I subscribe to a mailing list?*
 
 * To SUBSCRIBE to a mailing list called MYLIST:

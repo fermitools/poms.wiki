@@ -1,9 +1,3 @@
----
-layout: page
-title: Launch Config File Templates
----
-* TOC
-{:toc}
 Here we provide sample config file templates and information on what you need to fill in or adjust for your individual needs.
 
 This requires fife_utils v3_2_1b1 or later.

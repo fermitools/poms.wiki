@@ -1,10 +1,3 @@
----
-layout: page
-title: Harnessing Data Dispatcher with POMS - Your Campaign Command Center
----
-* TOC
-{:toc}
-
 ## Introducing Data Dispatcher for POMS!
 * Data Dispatcher is one of three new systems in place that collaboratively manage the storage/location of files and metadata, and orchestrates the execution of projects based on a given project id, dataset, or query.
     

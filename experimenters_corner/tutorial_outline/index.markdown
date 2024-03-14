@@ -1,9 +1,3 @@
----
-layout: page
-title: Tutorial Outline
----
-* TOC
-{:toc}
 ## Front page
 
 * Service status

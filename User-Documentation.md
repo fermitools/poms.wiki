@@ -1,9 +1,3 @@
----
-title: "User Documentation"
-geekdocToC: 6
----
-
-
 ### POMS Overview
 
 The *Production Operations Management System* (POMS) is a project designed to provide  a service to assist production teams and analysis groups of experiments in their MC production and DATA processing. As the quantity of data originated by the running experiments greatly increases, the ability of simplifying the steps in data processing and management has become more and more appealing to the users.

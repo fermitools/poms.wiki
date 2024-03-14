@@ -1,9 +1,3 @@
----
-layout: page
-title: Job Efficiency Histo Help
----
-* TOC
-{:toc}
 This page shows the jobs as a sideways histogram by efficiency, with 10% wide buckets labeled with the percentage efficiency range.
 
 ![efficiencyscreen.png]({{ site.url }}/docs/images/efficiencyscreen.png)

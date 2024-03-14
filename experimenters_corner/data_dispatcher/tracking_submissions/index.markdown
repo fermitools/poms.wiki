@@ -1,10 +1,3 @@
----
-layout: page
-title: Tracking Submissions
----
-* TOC
-{:toc}
-
 As highlighted earlier, real-time tracking of data dispatcher project submissions is facilitated through POMS. This capability is enabled via several avenues, including the newly integrated Data Dispatcher UI components found on campaign, stage, and submission details pages. Moreover, akin to SAM submissions, you can access submission statistics and review output files seamlessly. This feature amplifies transparency and enables a dynamic monitoring framework for all your data handling operations.
 
 ## Tracking via UI Elements

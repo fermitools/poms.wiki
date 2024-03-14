@@ -1,9 +1,3 @@
----
-layout: page
-title: Protodune
----
-* TOC
-{:toc}
 In order to submit and monitor your campaigns through POMS, you will need to do three stages create compose a launch template, a job type, and a campaign stage. This example is specific to ProtoDUNE collaboration.
 
 #### Compose Launch template

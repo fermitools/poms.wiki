@@ -1,10 +1,3 @@
----
-layout: page
-title: Launch Template Edit Help
----
-* TOC
-{:toc}
-
 
 This page lets you configure a launch template, which specifies where you log in and what you setup to launch jobs.
 

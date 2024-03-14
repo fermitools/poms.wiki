@@ -1,9 +1,3 @@
----
-layout: page
-title: How To Use Poms
----
-* TOC
-{:toc}
 In order to be able to use POMS you need to be affiliated with a Fermilab experiment and have a computer account at Fermilab.
 
 ## How to access to the POMS services

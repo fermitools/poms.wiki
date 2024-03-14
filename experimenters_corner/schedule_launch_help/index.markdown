@@ -1,9 +1,3 @@
----
-layout: page
-title: Schedule Launch Help
----
-* TOC
-{:toc}
 This page lets you generate/update a crontab entry to push the "launch jobs" button for
 this project on a schedule.
 

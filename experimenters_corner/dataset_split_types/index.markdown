@@ -1,9 +1,3 @@
----
-layout: page
-title: Dataset Split Types
----
-* TOC
-{:toc}
 POMS supports several dataset split types, and more can be added as plugins. We will attempt to document them here as they are added. They are specified with a function-like notation:
 
   **name ( parameters )**

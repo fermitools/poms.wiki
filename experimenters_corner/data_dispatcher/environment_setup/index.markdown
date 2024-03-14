@@ -1,10 +1,3 @@
----
-layout: page
-title: Environment Setup
----
-* TOC
-{:toc}
-
 In configuring Data Dispatcher/Metacat, some vital environment variables in your launch scripts and campaign configuration (.cfg) files need attention. They encompass:
 
 * ### Minimum Required Environment Variables for POMS and fife_wrap:

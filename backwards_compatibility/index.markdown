@@ -1,10 +1,3 @@
----
-layout: page
-title: "Release v4.0.0 Backward Compatibility"
----
-* TOC
-{:toc}
-
 <h3>What You need to know!</h3> 
 
 As you probably have seen from the Release Notes there has been several changes in this new version.

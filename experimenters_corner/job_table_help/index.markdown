@@ -1,9 +1,3 @@
----
-layout: page
-title: Job Table Help
----
-* TOC
-{:toc}
 The job table is a searchable list of jobs meeting various criteria.
 
 ## Job columns

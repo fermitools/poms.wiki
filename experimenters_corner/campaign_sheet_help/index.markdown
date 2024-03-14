@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Sheet Help
----
-* TOC
-{:toc}
 Column definitions will be here...
 
 ##### day

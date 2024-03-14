@@ -1,9 +1,3 @@
----
-layout: page
-title: Editing Job Types
----
-* TOC
-{:toc}
 This lets you set the commands to launch a job of a given type.
 
 First you pick the experiment appropriately,then you choose an campaign from the list,

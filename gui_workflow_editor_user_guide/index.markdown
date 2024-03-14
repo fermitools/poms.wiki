@@ -1,10 +1,3 @@
----
-layout: page
-title: GUI Campaign Editor User Guide
----
-* TOC
-{:toc}
-
 ### Getting there
 
 You can either:

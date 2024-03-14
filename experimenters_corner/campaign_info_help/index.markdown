@@ -1,9 +1,3 @@
----
-layout: page
-title: Campaign Info Help
----
-* TOC
-{:toc}
 This page gives you information on a given campaign, and
 allows you to perform actions like:
 

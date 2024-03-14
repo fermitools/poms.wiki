@@ -1,9 +1,3 @@
----
-layout: page
-title: Glossary
----
-* TOC
-{:toc}
 This page defines various terms used in POMS, and help links in the application may point here.
 
 ### Campaign

@@ -1,9 +1,3 @@
----
-layout: page
-title: Getting More Memory In Recovery Jobs
----
-* TOC
-{:toc}
 Two approaches here:
 
 * For jobs with fixed/no inputs (i.e. event generation) use [autorelease](https://cdcvs.fnal.gov/redmine/projects/fife_utils/wiki/Using_autorelease_for_more_memory) to restart jobs that get held for memory.
