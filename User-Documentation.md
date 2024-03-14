@@ -20,7 +20,7 @@ The ultimate goal is the most efficient utilization of all computing resources a
 
 POMS runs behind a web service interface that provides both interactive pages to the users, and a REST interfaces to scripts that interact with it. This means that experiments can use POMS through their web browser to configure and run their production code, or they can use the poms_client and poms_jobsub_wrapper tools to submit jobs through a command line and have POMS tracking, debugging and monitoring them.
 
-To help understanding some terminology used in this document a [Glossary](:/glossary)  is provided.
+To help understanding some terminology used in this document a [Glossary](https://github.com/fermitools/poms/wiki/glossary)  is provided.
 
 #### Basic Concepts
 
@@ -92,7 +92,7 @@ Those steps are specified and grouped in three type of templates: _"Login Templa
 #### The _"Big Picture"_
 
 Before entering into the details of the components, let's examine the following _"Big Picture"_ for a hypothetical campaign called eve_mc which could represent the above 'Practical Scenario'.  
-This representation is done using the Campaign Editor, a POMS built-in tool which allows to create and manipulate campaigns. Details on how to use the tool  are available in the [Campaign Editor User Guide](:/gui_workflow_editor_user_guide) User Guide.
+This representation is done using the Campaign Editor, a POMS built-in tool which allows to create and manipulate campaigns. Details on how to use the tool  are available in the [Campaign Editor User Guide](https://github.com/fermitools/poms/wiki/gui_workflow_editor_user_guide) User Guide.
 
 ![eve_mc_campaign.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_campaign.png)
 
@@ -335,7 +335,7 @@ When you choose _Add a campaign_, after being prompted for a name, in this case 
 
 ![add_campaign_eve_calib.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/add_campaign_eve_calib.png)
 
-A basic campaign _skeleton_ is pre-built with default values, one generic stage which uses the generic login setup and job type.  This example will be used in the [Campaign Editor](:/campaign_editor) documentation to show how to use the tool.
+A basic campaign _skeleton_ is pre-built with default values, one generic stage which uses the generic login setup and job type.  This example will be used in the [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor) documentation to show how to use the tool.
 
 
 
@@ -480,7 +480,7 @@ If you don't use either cases, the software version will be stored in the databa
 
 * <i id="Parameter-Overrides">Parameter Overrides</i>:  This allows you to override parameters to your Job Type's launch command.  Clicking on the edit icon will pop up a window where you can specify the parameter as a key-value pairs that will be concatenated and put on the command line.  
   * Note that matching keys will replace matching keys from similar parameter lists you had previously assigned in the  _Definition Parameters_ in the Job Type.  
-  * Note that the values in the Parameter Overrides will have [Variable Substitution](:/variable_substitution) performed on them.
+  * Note that the values in the Parameter Overrides will have [Variable Substitution](https://github.com/fermitools/poms/wiki/variable_substitution) performed on them.
 
 * <i id="Tes-Parameter-Overrides">Test Parameter Overrides</i>:  These are used in the same fashion as the _Parameter Overrides_ but only when Testing the campaign submission (see later).
 
@@ -701,6 +701,6 @@ Then, checking the Campaign stage submissions again, you can finally see that al
 ![Monitor_all_submissions_and_history.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_all_submissions_and_history.png)
 
 
-* ### [Campaign Editor](:/campaign_editor)
+* ### [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor)
 
-* ### [Glossary](:/glossary)
+* ### [Glossary](https://github.com/fermitools/poms/wiki/glossary)

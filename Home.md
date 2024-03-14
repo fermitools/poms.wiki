@@ -11,15 +11,15 @@ POMS runs behind a web service interface that provides both interactive pages to
 
 
 
-## [POMS User Documentation](:/user_documentation)
+## [POMS User Documentation](https://github.com/fermitools/poms/wiki/user_documentation)
 
 For the full documentation please refer to
 
-* [POMS User Documentation](:/user_documentation)
-* [Campaign Editor](:/gui_workflow_editor_user_guide)
-* [POMS Client Documentation](:/client_documentation)
-* [Release Notes](:/release_notes)
-* [Release v4.0.0 Backward Compatibility - What You need to know](:/backwards_compatibility)
+* [POMS User Documentation](https://github.com/fermitools/poms/wiki/user_documentation)
+* [Campaign Editor](https://github.com/fermitools/poms/wiki/gui_workflow_editor_user_guide)
+* [POMS Client Documentation](https://github.com/fermitools/poms/wiki/client_documentation)
+* [Release Notes](https://github.com/fermitools/poms/wiki/release_notes)
+* [Release v4.0.0 Backward Compatibility - What You need to know](https://github.com/fermitools/poms/wiki/backwards_compatibility)
 
 POMS is interfaced to the following systems:
 
@@ -39,9 +39,9 @@ Users' mailing list : poms_announce@fnal.gov
 ----
 
 
-## [POMS Internals](:/internals)
+## [POMS Internals](https://github.com/fermitools/poms/wiki/internals)
 
 * This is only intended for developer audience
 
-## [Frequently Asked Questions](:/frequently_asked_questions)
+## [Frequently Asked Questions](https://github.com/fermitools/poms/wiki/frequently_asked_questions)
  
