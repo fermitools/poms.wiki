@@ -94,39 +94,39 @@ Those steps are specified and grouped in three type of templates: _"Login Templa
 Before entering into the details of the components, let's examine the following _"Big Picture"_ for a hypothetical campaign called eve_mc which could represent the above 'Practical Scenario'.  
 This representation is done using the Campaign Editor, a POMS built-in tool which allows to create and manipulate campaigns. Details on how to use the tool  are available in the [Campaign Editor User Guide](https://github.com/fermitools/poms/wiki/gui_workflow_editor_user_guide) User Guide.
 
-![eve_mc_campaign.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_campaign.png)
+![eve_mc_campaign.png](https://github.com/fermitools/poms/wiki/images/eve_mc_campaign.png)
 
 Let's see first a brief description of the elements in the campaign's layout:
 
 * _Login/Setup_ : This is the basic component which defines the host from which jobs will be launched, the account used to login into the host and the environment POMS configures for the jobs that will be launched. If you double click on the 'generic_fife_launch' login/setup element you will see the following:
 
-![eve_mc_login.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_login.png)
+![eve_mc_login.png](https://github.com/fermitools/poms/wiki/images/eve_mc_login.png)
 
 * _Job Type_ : This defines the type of job used for processing. Strictly speaking, there is no 'field' to store the job type, instead,  the type is the result of the launch script and parameters which are used to accomplish the purpose of the job.  As a suggestion, the user could give  it a meaningful name to reflect its purpose, for example _'Myjob_MC_' for a MonteCarlo job.  
 If you double click on the 'generic_fife_process' login/setup element you will see the following:
 
-![eve_mc_jobtype.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_jobtype.png)
+![eve_mc_jobtype.png](https://github.com/fermitools/poms/wiki/images/eve_mc_jobtype.png)
 
 * _Campaign Stage_: A stage consists of a Login/Setup, a Job Type and a set of definitions and parameters used to run the jobs for accomplishing a 'stage' of the whole campaign. Campaign stages can be connected by dependencies, for examples, files produced by one stage can be used as input for the next stage.  
 If you double click on a stage element you will see the following:
 
 
-![eve_mc_stage.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_stage.png)
+![eve_mc_stage.png](https://github.com/fermitools/poms/wiki/images/eve_mc_stage.png)
 
 * _Campaign Stage Dependency_: It defines how the stages depend on each other, typically specifying the file pattern of the files produce by one stage and used as input by the next stage.  
 If you double click on the arrow between two stages you will see the following:
 
-![eve_mc_dependency.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_dependency.png)
+![eve_mc_dependency.png](https://github.com/fermitools/poms/wiki/images/eve_mc_dependency.png)
 
 * _Campaign Defaults_:  default values used when adding a new stage. If you double click on the arrow between two stages you will see the following:
 
-![eve_mc_defaults.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_defaults.png)
+![eve_mc_defaults.png](https://github.com/fermitools/poms/wiki/images/eve_mc_defaults.png)
 
 
 Campaign stages can branch out, have further dependency and eventually come back together. An example of a possible scenario based on the previous example could be if after generating the events, the user wants to continue the simulation under two different detectors configurations, with and without noise , and then compare the results.  
 The picture below shows this new scenario:
 
-![eve_mc_campaign_double.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_campaign_double.png)
+![eve_mc_campaign_double.png](https://github.com/fermitools/poms/wiki/images/eve_mc_campaign_double.png)
 
 
 
@@ -149,7 +149,7 @@ Templates can be reused, cloned  and modified for different campaigns and are av
 
 Existing templates could be viewed following the  'Compose Login/setup'  link on the main page side panel to see if there is already a template usable for the purpose.  To create a new template just click the 'Add' button at the bottom of the page.
 
-![login_example.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/login_example.png)
+![login_example.png](https://github.com/fermitools/poms/wiki/images/login_example.png)
 
 Four fields need to be added or modified depending on the action:
 
@@ -184,7 +184,7 @@ You can view, create or clone existing job types following the main menu link to
 The page might show existing job types; as per the template you can modify existing ones or click the ‘Add’ button to create a new one.
 
 
-![job_type_example.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/job_type_example.png)
+![job_type_example.png](https://github.com/fermitools/poms/wiki/images/job_type_example.png)
 
 The following are the fields that need to be filled:
 
@@ -228,17 +228,17 @@ This is where the _Campaign Editor_ becomes very useful so you can create all th
 Let's see how we can get to the campaign eve_mc used in the initial example using the Campaign Editor.  
 Let's assume we have already defined the Login/setup and the job type. Also, let's assume we have created one stage for it, so basically starting with the following picture:
 
-![eve_mc_one_stage.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_one_stage.png)
+![eve_mc_one_stage.png](https://github.com/fermitools/poms/wiki/images/eve_mc_one_stage.png)
 
 As you can see in picture below, if you right click on the existing stage a pop up window will show up where you can 'Add Node' which is the editor generic notation for 'Add stage' in our case; replace ' undefined' with the stage name you want, in our case eve_g4: click OK and you will end up with what it is shown in the picture on the right.
 
-![eve_mc_add_stage.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_add_stage.png)  ![eve_mc_two_stages.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_two_stages.png)
+![eve_mc_add_stage.png](https://github.com/fermitools/poms/wiki/images/eve_mc_add_stage.png)  ![eve_mc_two_stages.png](https://github.com/fermitools/poms/wiki/images/eve_mc_two_stages.png)
 
 The second stage has been created with the default values and you can then open the form and change the fields accordingly.  
 The arrow that connects the two stages represents the dependency from the first stage. Double clicking on the arrow it shows the type of dependency, in this case stage eve_g4 will use files with pattern 'root' created by eve_gen.  
 If we  continue to add stages in the same fashion  the whole campaign will be generated.
 
-![eve_mc_dep_1_2.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_mc_dep_1_2.png)
+![eve_mc_dep_1_2.png](https://github.com/fermitools/poms/wiki/images/eve_mc_dep_1_2.png)
 
 
 #### Running the Campaign.
@@ -253,7 +253,7 @@ Find more information in the [Campaigns](#campaigns) section below.
 Lets see a general description of POMS from the Navigation perspective.  
 Logging into POMS will direct you to the Home Page:
 
-![poms_home_page.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/poms_home_page.png)
+![poms_home_page.png](https://github.com/fermitools/poms/wiki/images/poms_home_page.png)
 
 On the top right corner two selector fields show the experiment and the role based on your account; if you belong to multiple experiments you will be able to select accordingly.
 
@@ -292,7 +292,7 @@ From the center tiles selection
 One of the most useful section from the Menu is the 'Campaign Data'. Under 'Campaigns'  you can view  all the campaigns and select various actions on them.  
 In the following pictures, a filter on the campaign name has been applied to narrow down the list.
 
-![campaigns.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/campaigns.png)
+![campaigns.png](https://github.com/fermitools/poms/wiki/images/campaigns.png)
 
 Results can be sorted  by clicking on column headings and can be  filtered by typing strings to match in the boxes under the column headings.  
 You can configure what is displayed on the page from the group of check boxes. By default, you will see Active campaigns that belong to you and others  with Production role.
@@ -333,7 +333,7 @@ This section looks a little more in details on the actions you can perform from 
 
 When you choose _Add a campaign_, after being prompted for a name, in this case _eve_calib_ was given, you will be presented with the following page:
 
-![add_campaign_eve_calib.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/add_campaign_eve_calib.png)
+![add_campaign_eve_calib.png](https://github.com/fermitools/poms/wiki/images/add_campaign_eve_calib.png)
 
 A basic campaign _skeleton_ is pre-built with default values, one generic stage which uses the generic login setup and job type.  This example will be used in the [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor) documentation to show how to use the tool.
 
@@ -346,7 +346,7 @@ You will be prompted for a new name, in our case eve_test, then you will be redi
 
 The following picture illustrates the original campaign and the cloned one as they appear in the campaign editor.
 
-![eve_demo_clone.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_demo_clone.png)
+![eve_demo_clone.png](https://github.com/fermitools/poms/wiki/images/eve_demo_clone.png)
 
 As you can see, the new campaign has the new name assigned but all the stages have the _same_ names as the original, HOWEVER once saved, they become private to the new campaign.  
 In the bottom section the Login setup and job types are *NOT* cloned. This is purposely done since multiple campaigns could use same job types and users are encouraged to re-use them.   
@@ -355,10 +355,10 @@ For a visual quick association, each stage color is the same as the associated j
 
 The following picture shows how to change the name of the cloned stage to be more appropriate to the campaign:
 
-![eve_test_change_stname.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_change_stname.png)
+![eve_test_change_stname.png](https://github.com/fermitools/poms/wiki/images/eve_test_change_stname.png)
 The following picture shows the final campaign after changing the stage names.
 
-![eve_test_final.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_final.png)
+![eve_test_final.png](https://github.com/fermitools/poms/wiki/images/eve_test_final.png)
 
 #### Launch the campaign
 
@@ -368,7 +368,7 @@ This will launch the first stage,  eve_test_gen_v1.
 
 The 'Submissions running' will show that the campaign has submission. Then you can check also on the 'Submissions History' page:
 
-![eve_test_submission.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_submission.png)
+![eve_test_submission.png](https://github.com/fermitools/poms/wiki/images/eve_test_submission.png)
 
 As previously stated, each stage has its own page and can be individually launched which can be good in case of failure;  However, since the stages depend on each other, if no problems occur, after launching from first stage the whole campaign will be executed.
 
@@ -382,12 +382,12 @@ Just an example of possible use of the 'Pause' at this level could be to free re
 
 You can see in the following picture that the first stage has completed and the second stage started (top part of the picture) and then you can see that all three stages have completed.
 
-![eve_test_submission_3together.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_submission_3together.png)
+![eve_test_submission_3together.png](https://github.com/fermitools/poms/wiki/images/eve_test_submission_3together.png)
 
 From the following picture you can see that the 'gen' stage is finished and the stage 'sim' is in 'idle'  which could mean that part of the jobs are waiting in the queue to run.  
 You can click on the Status History green button and see the various states and the transition time. 
 
-![eve_test_submission_and_states_history.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_submission_and_states_history.png)
+![eve_test_submission_and_states_history.png](https://github.com/fermitools/poms/wiki/images/eve_test_submission_and_states_history.png)
 
 To get more information on the submitted jobs for the stage, you can follow two paths:
 
@@ -396,7 +396,7 @@ To get more information on the submitted jobs for the stage, you can follow two 
 
 Either way you will end up on the Campaign Stage page from which you can view all the information about the stage and the jobs:
 
-![eve_test_gen_v1_page.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_gen_v1_page.png)
+![eve_test_gen_v1_page.png](https://github.com/fermitools/poms/wiki/images/eve_test_gen_v1_page.png)
 
 A lot of information is available for the stage and we will cover the details under the [Campaign Stages](#a-stylecolorgreencampaign-stagesa) section.  
 
@@ -409,14 +409,14 @@ This action allows you to _override_  the automatic flow. A useful scenario wher
 
 To monitor the jobs, you can go to the 'All Jobs' in Landscape and see the list of jobs running. The following  pictures illustrate  fifebatch monitoring page where you can see  jobs for the first two stages,  gen_v1 and sim_v1.
 
-![eve_test_jobs.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_jobs.png)
+![eve_test_jobs.png](https://github.com/fermitools/poms/wiki/images/eve_test_jobs.png)
 
 
 If a stage had some issues, for example not all jobs succeed, the batch job Status would appear as in the following pictures where we use a different campaign to show what to expect:
 
-![eve_demo_stage_gen_fail.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_demo_stage_gen_fail.png)
+![eve_demo_stage_gen_fail.png](https://github.com/fermitools/poms/wiki/images/eve_demo_stage_gen_fail.png)
 
-![eve_demo_stage_gen_fail_landscape.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_demo_stage_gen_fail_landscape.png)
+![eve_demo_stage_gen_fail_landscape.png](https://github.com/fermitools/poms/wiki/images/eve_demo_stage_gen_fail_landscape.png)
 
 
 ### Campaign Stages
@@ -424,7 +424,7 @@ If a stage had some issues, for example not all jobs succeed, the batch job Stat
 Campaigns can have one or more stages. Stages represent different workflows for the campaign depending whether they are dependent on each other.  
 To view all the stages you can select the 'Campaign Stages' option from the side panel or you can go to the Campaigns page and click on the campaign of interest and you will be redirected to the stages page.
 
-![campaigns_to_stages.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/campaigns_to_stages.png)
+![campaigns_to_stages.png](https://github.com/fermitools/poms/wiki/images/campaigns_to_stages.png)
 
 The table shows campaigns and the associated stages. You can sort and filter to narrow down the choices. Clicking on a stage you will be redirected to the stage page where you can view all the stage information.  
 This will be covered later on under the  [Campaign Stage Page Information](#a-stylecolormagentacampaign-stage-page-informationa) section.
@@ -434,16 +434,16 @@ This will be covered later on under the  [Campaign Stage Page Information](#a-st
 Because the stage belongs to a campaign, to add or modify stages you will use the Campaign Editor.  
 As an example, here we will keep using our eve_test campaign. From the picture you will notice the color coordination between each stage and the job type, just an easy visual way to associate the items.
 
-![eve_test_final.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_final.png)
+![eve_test_final.png](https://github.com/fermitools/poms/wiki/images/eve_test_final.png)
 
 The following picture shows how to view and edit the stage. As a side note, you might notice that the eve_test_gen_v1 stage position on the editor board has changed to better view the layout.  
 Moving the elements around can be very useful when campaigns have many stages; the new position is saved as well when you save the campaign.
 
-![eve_test_editor.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_editor.png)
+![eve_test_editor.png](https://github.com/fermitools/poms/wiki/images/eve_test_editor.png)
 
 Let's examine in details the fields for a stage: some are text fields, some are pull-down menus and some upon 'Edit' will open other pop-up windows:
 
-![eve_test_stage_form.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_stage_form.png)
+![eve_test_stage_form.png](https://github.com/fermitools/poms/wiki/images/eve_test_stage_form.png)
 
 * <i id="Name">_Name_</i> : the name for this stage, which,  as a suggestion, it could be something meaningful for the purpose of the stage.
 
@@ -527,7 +527,7 @@ The single-percent is for a POMS defined value, and the double-percent one is fo
 #### Campaign Stage Login/Setup and Job Type
 
 The following picture shows the Login/Setups and the Jobtype for the current stage.
-![eve_test_login_jobtype.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_login_jobtype.png)
+![eve_test_login_jobtype.png](https://github.com/fermitools/poms/wiki/images/eve_test_login_jobtype.png)
 
 For details on the Login/Setup and Job Type definition please refer to [Compose a login setup](#compose-a-loginsetup-script) and [Compose a job type](#compose-a-job-type) sections.  
 One thing to keep in mind is that the Login/Setup and the Job Type are now campaign specific, they may be shared by other campaigns; if this is the case and you want to change any of the fields in either components you will be asked to change the name not to affect other campaigns.
@@ -536,25 +536,25 @@ One thing to keep in mind is that the Login/Setup and the Job Type are now campa
 
 The following picture shows the available Split types.
 
-![eve_test_stage_and_split_types.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_stage_and_split_types.png)
+![eve_test_stage_and_split_types.png](https://github.com/fermitools/poms/wiki/images/eve_test_stage_and_split_types.png)
 
 Depending on the selection, more information can be filled in the form accordingly and also in the dataset or split type data field for which  an 'Edit' button may appear.  
 For example, if you choose a split type of 'list' then you will use the dataset field to specify the list itself, see example below:
 
-![eve_test_stage_list_split_type.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_stage_list_split_type.png)
+![eve_test_stage_list_split_type.png](https://github.com/fermitools/poms/wiki/images/eve_test_stage_list_split_type.png)
 
 In this case three datasets have been assigned, ds1,ds2 and ds3 leading to use ds1 in first submission, ds2 in second etc etc.
 
 Another interesting example for  split types is the 'multiparam' option:
 
-![eve_test_stage_multip_split_type.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_stage_multip_split_type.png)
+![eve_test_stage_multip_split_type.png](https://github.com/fermitools/poms/wiki/images/eve_test_stage_multip_split_type.png)
 
 When you select the multiparam split type and accept it, the field 'dataset or split type data' on the form appears with an additional 'Edit' button to pass the desired information.  
 The final results is a list of lists: internally this is translated  in all the possible permutations which will be used, one per submission.  
 Example, let's say you want to generate different particles at different energies to produce data to be used in particle simulation through a detector.  
 So you could enter the following data:
 
-![eve_test_ele_mu_multip.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_ele_mu_multip.png)
+![eve_test_ele_mu_multip.png](https://github.com/fermitools/poms/wiki/images/eve_test_ele_mu_multip.png)
 
 This will generate the following permutations:
 * electron_1GeV
@@ -579,14 +579,14 @@ and if you submit again:
 If you try to submit more times than the number of permutations, in our case 4, you would get and error and to submit again,
 from the stage page, you need to reset the 'Last Split', see the following snippet from the campaign stage page:
 
-![eve_test_gen_no_split_error.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_gen_no_split_error.png)
+![eve_test_gen_no_split_error.png](https://github.com/fermitools/poms/wiki/images/eve_test_gen_no_split_error.png)
 
 
 #### Campaign Stage Page Information
 
 Each stage of a campaign has its own page with a lot of information:
 
-![eve_test_stage_sim_page.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_stage_sim_page.png)
+![eve_test_stage_sim_page.png](https://github.com/fermitools/poms/wiki/images/eve_test_stage_sim_page.png)
 
 The page has several sections organized by the type of information they present:
 
@@ -602,7 +602,7 @@ The top section shows plot generated within Landscape with statistics for the la
 * Links to Recent Launch Outputs.
 
 Reports:
-Two types of reports are available (for a more general description with pictures see the [Monitoring](#monitoring) section below:
+Two types of reports are available (for a more general description with pictures see the [Monitoring](#monitoring) section below):
 
 * Reports generated and available from the Landscape web pages
   * Production Shifter Page:  a summary for the last 24 hours for your experiment of all the campaign/stages jobs.
@@ -636,9 +636,9 @@ To stop submissions, the "Delete" button should clear the current entry to "None
 If after _commands_  you click on  _'Campaign Stage Submission'_ on the stage page, you will see the submission id for the stage and the status is _New_.  
 If you decide NOT to submit using the commands, after two hours the launch will be automatically killed for you.  See the pictures below:
 
-![f_demo_1_reco_cmds_list.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/f_demo_1_reco_cmds_list.png)
+![f_demo_1_reco_cmds_list.png](https://github.com/fermitools/poms/wiki/images/f_demo_1_reco_cmds_list.png)
 
-![f_demo_1_reco_submission_history_new.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/f_demo_1_reco_submission_history_new.png)
+![f_demo_1_reco_submission_history_new.png](https://github.com/fermitools/poms/wiki/images/f_demo_1_reco_submission_history_new.png)
 
 
 #### Cloning a Stage
@@ -646,11 +646,11 @@ If you decide NOT to submit using the commands, after two hours the launch will 
 From the Campaign Editor you can clone stages; using our eve_test campaign, if you right click on, for example, eve_test_gen_v1 stage, the 'Add Stage' pop up window will appear.  
 An interesting way to clone, is simply to specify how many 'copies' of the original you want, 3 in the example, using the simple syntax  _*3_ :
 
-![eve_test_cloning_stages.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_cloning_stages.png)
+![eve_test_cloning_stages.png](https://github.com/fermitools/poms/wiki/images/eve_test_cloning_stages.png)
 
 and you will end up with three copies with a default naming conventions as shown in the next picture:
 
-![eve_test_cloned_stages.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/eve_test_cloned_stages.png)
+![eve_test_cloned_stages.png](https://github.com/fermitools/poms/wiki/images/eve_test_cloned_stages.png)
 
 The new stages are created independently from each other and they all inherit the fields and definitions of the original stage.  
 At this point you can edit them and do whatever you need. Remember to save them!
@@ -660,12 +660,12 @@ At this point you can edit them and do whatever you need. Remember to save them!
 POMS provides few sample campaigns for the user to view and clone; then the cloned campaign can be saved and modified accordingly using the Campaign Editor.  
 Few sample campaign are provided which you can view to see which one could fit your purpose. 
 
-![clone_from_sample.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/clone_from_sample.png)
+![clone_from_sample.png](https://github.com/fermitools/poms/wiki/images/clone_from_sample.png)
 
 When you click on 'Clone Campaign' a pop up box opens up in which you specify the desired name for the cloned campaign.  
 You will notice that the name you provided, in this case mvi_test, replaces the word 'sample' in the original campaign name.
 
-![clone_sample_before_after.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/clone_sample_before_after.png)
+![clone_sample_before_after.png](https://github.com/fermitools/poms/wiki/images/clone_sample_before_after.png)
 
 Another thing to notice is that the stages have kept the original names: since stages belong to a campaign, duplicate names across campaigns are allowed.  
 Remember to save the campaign before leaving the Campaign Editor.
@@ -680,27 +680,27 @@ Let's use for our examples the campaign f_demo_2_mvi which has three stages:
 
 Launching the campaign it will launch the three stages in sequence, provided all goes well. To monitor we need to go the the first stage page (we will show just the top section of the page):
 
-![Monitor_eg_v1_page.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_eg_v1_page.png)
+![Monitor_eg_v1_page.png](https://github.com/fermitools/poms/wiki/images/Monitor_eg_v1_page.png)
 
 If you follow the link for _Campaign Stage Submissions_ you can see the leader job in a 'New' state:
 
-![Monitor_eg_v1_submission_new.pn](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_eg_v1_submission_new.png)
+![Monitor_eg_v1_submission_new.pn](https://github.com/fermitools/poms/wiki/images/Monitor_eg_v1_submission_new.png)
 
 After a little bit, if you view the same page again, you can see that the stage is in running mode and you can click on History to see the transitions:
 
-![Monitor_eg_submission_and_history.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_eg_submission_and_history.png)
+![Monitor_eg_submission_and_history.png](https://github.com/fermitools/poms/wiki/images/Monitor_eg_submission_and_history.png)
 
 
 You can see jobs information also viewing Kibana plots in Landscape selecting the 'All jobs' option from the 'Jobs' menu item on the side panel:  
 In the following picture you can see jobs for all the three stages
 
-![Monitor_kibana_dashboard_all3stages.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_kibana_dashboard_all3stages.png)
+![Monitor_kibana_dashboard_all3stages.png](https://github.com/fermitools/poms/wiki/images/Monitor_kibana_dashboard_all3stages.png)
 
 Then, checking the Campaign stage submissions again, you can finally see that all three stages have finished and you can view the individual history with the transitions times:
 
-![Monitor_all_submissions_and_history.png](/Users/ltrestka/Desktop/src/poms_src/poms_documentation_md/images/Monitor_all_submissions_and_history.png)
+![Monitor_all_submissions_and_history.png](https://github.com/fermitools/poms/wiki/images/Monitor_all_submissions_and_history.png)
 
 
-* ### [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor)
+* ### [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign-editor)
 
 * ### [Glossary](https://github.com/fermitools/poms/wiki/glossary)

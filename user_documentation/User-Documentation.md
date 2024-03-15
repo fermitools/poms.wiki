@@ -535,7 +535,7 @@ The single-percent is for a POMS defined value, and the double-percent one is fo
 The following picture shows the Login/Setups and the Jobtype for the current stage.
 ![eve_test_login_jobtype.png](https://github.com/fermitools/poms/wiki/images/eve_test_login_jobtype.png)
 
-For details on the Login/Setup and Job Type definition please refer to [Compose a login setup]({{ site.url }}#compose-a-loginsetup-script) and [Compose a job type]({{ site.url }}#compose-a-job-type) sections.  
+For details on the Login/Setup and Job Type definition please refer to [Compose a login setup](https://github.com/fermitools/poms/wiki#compose-a-loginsetup-script) and [Compose a job type](https://github.com/fermitools/poms/wiki#compose-a-job-type) sections.  
 One thing to keep in mind is that the Login/Setup and the Job Type are now campaign specific, they may be shared by other campaigns; if this is the case and you want to change any of the fields in either components you will be asked to change the name not to affect other campaigns.
 
 #### Campaign Stage Datasets and Split types

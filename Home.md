@@ -11,33 +11,33 @@ POMS runs behind a web service interface that provides both interactive pages to
 
 
 
-## [POMS User Documentation](https://github.com/fermitools/poms/wiki/user_documentation)
+## [POMS User Documentation](https://github.com/fermitools/poms/wiki/user-documentation)
 
 For the full documentation please refer to
 
-* [POMS User Documentation](https://github.com/fermitools/poms/wiki/user_documentation)
-* [Campaign Editor](https://github.com/fermitools/poms/wiki/gui_workflow_editor_user_guide)
-* [POMS Client Documentation](https://github.com/fermitools/poms/wiki/client_documentation)
-* [Release Notes](https://github.com/fermitools/poms/wiki/release_notes)
-* [Release v4.0.0 Backward Compatibility - What You need to know](https://github.com/fermitools/poms/wiki/backwards_compatibility)
+* [POMS User Documentation](https://github.com/fermitools/poms/wiki/user-documentation)
+* [Campaign Editor](https://github.com/fermitools/poms/wiki/gui-workflow-editor-user-guide)
+* [POMS Client Documentation](https://github.com/fermitools/poms/wiki/client-documentation)
+* [Release Notes](https://github.com/fermitools/poms/wiki/release-notes)
+* [Release v4.0.0 Backward Compatibility - What You need to know](https://github.com/fermitools/poms/wiki/backwards-compatibility)
 
 POMS is interfaced to the following systems:
 
 * ["Jobsub"](https://cdcvs.fnal.gov/redmine/projects/jobsub/wiki): a service that provides support for the job lifecycle enabling the management of jobs on distributed resources, such as the Grid.
-* ["SAM"](https://cdcvs.fnal.gov/redmine/projects/sam/wiki/User_Guide_for_SAM): the data handling system, to keep track of files, their meta-data and processing. 
+* ["SAM"](https://cdcvs.fnal.gov/redmine/projects/sam/wiki/User-Guide-for-SAM): the data handling system, to keep track of files, their meta-data and processing. 
 * ["FIFEmon"](https://landscape.fnal.gov/monitor): for monitoring.
-* ["FIFE_UTILS"](https://cdcvs.fnal.gov/redmine/projects/fife_utils/wiki)
+* ["FIFE_UTILS"](https://cdcvs.fnal.gov/redmine/projects/fife-utils/wiki)
 
 ----
 
 The production instance of POMS is at: [https://poms.fnal.gov](https://poms.fnal.gov/)
 
-If new to computing at Fermilab, please read: FIFE Wiki page: ["Welcome New Computing Users"](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Welcome_New_Computing_Users)
+If new to computing at Fermilab, please read: FIFE Wiki page: ["Welcome New Computing Users"](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Welcome-New-Computing-Users)
 
 Users' mailing list : poms_announce@fnal.gov
 
 ----
 
 
-## [Frequently Asked Questions](https://github.com/fermitools/poms/wiki/frequently_asked_questions)
+## [Frequently Asked Questions](https://github.com/fermitools/poms/wiki/frequently-asked-questions)
  
