@@ -22,7 +22,3 @@ Host name like "some_node.fnal.gov"
 ##### Account
 
 Account name
-
-##### Setup
-
-A set of shell commands setting up the environment for campaign to run. This will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution)   performed.

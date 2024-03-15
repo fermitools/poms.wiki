@@ -99,7 +99,7 @@ Those steps are specified and grouped in three type of templates: _"Login Templa
 #### The _"Big Picture"_
 
 Before entering into the details of the components, let's examine the following _"Big Picture"_ for a hypothetical campaign called eve_mc which could represent the above 'Practical Scenario'.  
-This representation is done using the Campaign Editor, a POMS built-in tool which allows to create and manipulate campaigns. Details on how to use the tool  are available in the [Campaign Editor User Guide](https://github.com/fermitools/poms/wiki/gui_workflow_editor_user_guide) User Guide.
+This representation is done using the Campaign Editor, a POMS built-in tool which allows to create and manipulate campaigns. Details on how to use the tool  are available in the [Campaign Editor User Guide](https://github.com/fermitools/poms/wiki/gui-workflow-editor-user-guide) User Guide.
 
 ![eve_mc_campaign.png](https://github.com/fermitools/poms/wiki/images/eve_mc_campaign.png)
 
@@ -342,7 +342,7 @@ When you choose _Add a campaign_, after being prompted for a name, in this case 
 
 ![add_campaign_eve_calib.png](https://github.com/fermitools/poms/wiki/images/add_campaign_eve_calib.png)
 
-A basic campaign _skeleton_ is pre-built with default values, one generic stage which uses the generic login setup and job type.  This example will be used in the [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor) documentation to show how to use the tool.
+A basic campaign _skeleton_ is pre-built with default values, one generic stage which uses the generic login setup and job type.  This example will be used in the [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign-editor) documentation to show how to use the tool.
 
 
 
@@ -487,7 +487,6 @@ If you don't use either cases, the software version will be stored in the databa
 
 * <i id="Parameter-Overrides">Parameter Overrides</i>:  This allows you to override parameters to your Job Type's launch command.  Clicking on the edit icon will pop up a window where you can specify the parameter as a key-value pairs that will be concatenated and put on the command line.  
   * Note that matching keys will replace matching keys from similar parameter lists you had previously assigned in the  _Definition Parameters_ in the Job Type.  
-  * Note that the values in the Parameter Overrides will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution) performed on them.
 
 * <i id="Tes-Parameter-Overrides">Test Parameter Overrides</i>:  These are used in the same fashion as the _Parameter Overrides_ but only when Testing the campaign submission (see later).
 
@@ -708,6 +707,6 @@ Then, checking the Campaign stage submissions again, you can finally see that al
 ![Monitor_all_submissions_and_history.png](https://github.com/fermitools/poms/wiki/images/Monitor_all_submissions_and_history.png)
 
 
-* ### [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign_editor)
+* ### [Campaign Editor](https://github.com/fermitools/poms/wiki/campaign-editor)
 
 * ### [Glossary](https://github.com/fermitools/poms/wiki/glossary)

@@ -22,6 +22,3 @@ If you have a fixed number of output files per job, you can enter it here.
 
 A database-'like' , percent sign wildcard, file pattern that matches your output files. Being more specific than the default '%' lets us distinguish actual output files from log files, etc.
 
-#### Launch Script
-
-The commands you will run to launch a job of this type. This will have [Variable Substitution](https://github.com/fermitools/poms/wiki/internals/variable_substitution)  performed.

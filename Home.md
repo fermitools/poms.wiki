@@ -39,9 +39,5 @@ Users' mailing list : poms_announce@fnal.gov
 ----
 
 
-## [POMS Internals](https://github.com/fermitools/poms/wiki/internals)
-
-* This is only intended for developer audience
-
 ## [Frequently Asked Questions](https://github.com/fermitools/poms/wiki/frequently_asked_questions)
  
