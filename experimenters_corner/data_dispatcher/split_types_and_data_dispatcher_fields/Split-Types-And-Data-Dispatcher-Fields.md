@@ -1,8 +1,8 @@
 # Data Dispatcher Field Guide
 
 > #### Legend
-> **Bold Field Name**: Requires ONE and ONLY one, NOT both. (1 of the 2 fields)
-> *Italic Field Name*: Hidden field generated and used ONLY by POMS.
+> **Bold Field Name**: Requires ONE and ONLY one, NOT both. (1 of the 2 fields)<br/>
+> *Italic Field Name*: Hidden field generated and used ONLY by POMS.<br/>
 > **Bold Option**: Default Value, or null if not set
 
 | Field Name| Data Type | Options |  POMS Generated Flag | Usage Details |
