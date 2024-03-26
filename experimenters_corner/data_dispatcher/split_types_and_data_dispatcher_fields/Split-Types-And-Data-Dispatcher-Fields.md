@@ -1,11 +1,25 @@
-> Some of the split types in POMS are essentially [deprecated](#simple) due to the ability to utilize complex MQL queries to specify files within a project. However, split types will continue to work with Data Dispatcher the same as they do with SAM.
-* To utilize split-types for your campaign stages, you can set them up the same as you would with a SAM campaign. This can be done via ini file, or the campaign editor.
-* If using a split type, ensure that:
-	* The "**data_dispatcher_project_id**" field ***IS*** blank.
-	* The "**data_dispatcher_dataset_query**" ***IS NOT*** blank, and is in the format required by the selected split-type.
+# Data Dispatcher Field Guide
+
+> #### Legend
+> **Bold Field Name**: Requires ONE and ONLY one, NOT both. (1 of the 2 fields)
+> *Italic Field Name*: Hidden field generated and used ONLY by POMS.
+> **Bold Option**: Default Value, or null if not set
+
+| Field Name| Data Type | Options |  POMS Generated Flag | Usage Details |
+|-----------|-----------|---------|----------------------|---------------|
+| *Task ID* | uuid | <center>---</center> | POMS_DATA_DISPATCHER_TASK_ID | Auto-generated unique identifier for all submissions carried via POMS, used for monitoring, and keeping track of the associated project/submission status.
+|**Project ID**| Integer | <center>---</center> | POMS_DATA_DISPATCHER_PROJECT_ID | Numerical value of existing project id. If this value is set, Dataset Query is ignored. <br/> <br/>**Note**: If using the '1P' stage methodology, POMS will automatically set this value if creating a project via dataset query. Otherwise, it will use what is already here.
+|**Dataset Query**| String | <center>---</center> | POMS_DATA_DISPATCHER_DATASET_QUERY | MQL query for fetching project files. Creates a new project with matching files at submission time (See 'Stage Methodology').
+|Idle Timeout|Integer | <center>---</center> | <center>---</center> | If there is no file reserve/release activity for the specified time interval, the project goes into 'abandoned' state. Default is 72 hours (3 days). <br/>Set to 0 to have the project remain active until complete. <br/>*Measured in seconds*.
+|Worker Timeout|Integer| <center>---</center> | <center>---</center> | If not 0 or null, all file handles will be automatically released if allocated by same worker for longer than the `idle_timeout`. <br/>*Measured in seconds*.
+|Load Limit|Integer| <center>---</center> | POMS_DATA_DISPATCHER_LOAD_LIMIT | The maximum number of files within a project to process per submission. <br/>Leave blank, or set to 0 if the goal is to process all files within a project.
+|Virtual| Boolean | true / **false** | POMS_DATA_DISPATCHER_PROJECT_VIRTUAL | Set this to true if files within your project are not physically stored somewhere. Or otherwise unretrievable in your specified RSE.
+|Stage Methodology| String| **standard** / 1P | <center>---</center> | Determines how POMS should handle the creation of new data dispatcher projects. This only applies if a Dataset Query is used. <br/> <br/>**Standard**: POMS will create a new data dispatcher project using the provided dataset query on each campaign stage submission.<br/> <br/>**OneP (1P)**: POMS will create a new data dispatcher project with the provided dataset query during the FIRST submission of the campaign stage only. All subsequent submissions of this campaign stage will use this project, unless the query is changed.
+|Recovery Mode| String | **standard** / aggressive | <center>---</center> | Specified how POMS should behave regarding recovery jobs. <br/><br/>**Standard**: POMS will automatically run recovery submission up to a maximum of 2 times, as needed. It will then continue with dependency launches, or subsequent stages.<br/><br/>**Aggressive**: POMS will continuously run automatic recovery submissions until the project completion percentage matches specified value, or 100%. Dependency submissions, and subsequent stages will not be launched until this threshold is met.
+
 
 ## Notes on usage of data dispatcher fields:
-
+* There are several new fields to use when configuring a data dispatcher project in poms.
 * Stages **require** either a `data_dispatcher_dataset_query` **OR** `data_dispatcher_project_id`.
 
 ### data_dispatcher_project_id
@@ -88,3 +102,12 @@
             > **data_dispatcher_dataset_query** = parents(fids 12345, 678910,... )
             
     * For guidance on constructing MQL queries, refer to: [Metadata Query Language](https://metacat.readthedocs.io/en/latest/mql.html)
+
+
+
+## Split Types
+> Some of the split types in POMS are essentially [deprecated](#simple) due to the ability to utilize complex MQL queries to specify files within a project. However, split types will continue to work with Data Dispatcher the same as they do with SAM.
+* To utilize split-types for your campaign stages, you can set them up the same as you would with a SAM campaign. This can be done via ini file, or the campaign editor.
+* If using a split type, ensure that:
+	* The "**data_dispatcher_project_id**" field ***IS*** blank.
+	* The "**data_dispatcher_dataset_query**" ***IS NOT*** blank, and is in the format required by the selected split-type.

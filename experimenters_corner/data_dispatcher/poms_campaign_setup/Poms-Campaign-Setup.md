@@ -34,34 +34,54 @@ Historically, campaigns in POMS have been configured to run exclusively on SAM. 
 	> **Note**: The above example defined both *data_dispatcher_dataset_query* ***and*** *data_dispatcher_dataset_project_id*  for *informational purposes only*
 	> *  Only one of these should be used for each campaign stage. See [usage notes](#notes-on-usage-of-data-dispatcher-fields) below for details.
 
-### By GUI Campaign Editor
-* #### Campaign
-	* Double click on your campaign
-		* Select ***data_dispatcher*** as the *data_handling_service* by selecting it from the dropdown.
-		* Click Save
+## Setting Up Data Dispatcher Via GUI Editor
+### Campaign Defaults
+#### Data Handling Service Editor
+```
+In order to enable data dispatcher for your campaign, you will need to select 'data_dispatcher' as your 'data_handling_service'
+```
+1. In the GUI editor, double-click on your campaign
+2. Click "Edit" on the ***data_handling_service*** field.
+3. Select ***data_dispatcher*** from the dropdown.
+	> This is set to SAM by default. As such - campaign's using SAM should update their dataset and split data here as well.
+4. Click 'Accept'
 
-	<center>
-		<img name="Campaign_Editor_1" src="https://github.com/fermitools/poms/wiki/images/Campaign_Editor_1.png">
-		<label style="font-size: 12px;" for="Campaign_Editor_1">
-			<br>
-			<b>Figure 1</b>: Campaign Editor, note the dropdown menu next to <i>data_handling_service</i>
-		</label>
-	</center>
+Additionally, the ***Data Handling Service Editor*** provides your campaign with **default settings** for all campaign stages.
+Values set at this level are carried over into campaign stages, unless overridden.
+> Note: If you set a value at the campaign level, ***ALL campaign stages will have these values set***  for the specified field. 
+> Stage specific values should not be set at this level. See the [Data Dispatcher Settings](#data-dispatcher-settings) section below for stage specific configuration.
+
+After this, you will see new widgets throughout POMS, which provide data about submissions carried out through poms.
+		
+<center>
+	<img name="Campaign_Editor_1" src="https://github.com/fermitools/poms/wiki/images/data_handling_service_editor.png">
+	<label style="font-size: 12px;" for="Campaign_Editor_1">
+		<br>
+		<b>Figure 1</b>: Data Handling Service Editor<br/>To open the editor, click on the "Edit" button next to the <i>data_handling_service</i> field.
+	</label>
+</center>
 
 * * *
+### Campaign Stages
+#### Data Dispatcher Settings
+```
+Use this field to update your Data dispatcher project settings for campaign stages. 
+POMS will use these settings to create new data dispatcher projects, retrieve existing projects, and determine how to handle submissions. 
+```
+1. In the GUI editor, click on a campaign stage.
+2. Click the "Edit" button next to the  *data_dispatcher_settings* field.
+3. Provide the values that are specific to your project.
+	- At a minimum, you need to provide ***ONE*** of the following:
+		- project_id, use this for an existing project.
+			> Note: If this value is set, POMS will ignore the dataset_query and submit this project for every submission for this campaign stage.
+		- dataset_query ([MQL Format](https://metacat.readthedocs.io/en/latest/mql.html)), use this to create new projects at submission time.
+			> This is useful for dynamic campaign stages and when working with datasets that are frequently modified, especially if utilizing split types.
+4. Click 'Accept'
 
-* #### Campaign Stage
-	* Enter *data_dispatcher_dataset_query* **OR** *data_dispatcher_project_id*
-	* Click Save
-	> By selecting data_dispatcher as the *data_handling_service*, the remaining campaign setup will follow a flow similar to what users are accustomed to, with a few key differences:
-	> * *sam_dataset_or_split_data* is grayed out and cannot be modified.
-	> * A new field *data_dispatcher_dataset_query* is now used in place of the sam_dataset. **IMPORTANT**: this should be an MQL query, not a dataset.
-	> * A new *data_dispatcher_project_id* exists and takes a numerical value, which is used as the project id for each submission for this stage.
-
-	<center>
-		<img name="Campaign_Editor_2" src="https://github.com/fermitools/poms/wiki/images/Campaign_Editor_2.png">
-		<label style="font-size: 12px;" for="Campaign_Editor_2">
-			<br>
-			<b>Figure 2</b>: Campaign Stage Editor, note the new fields: *data_dispatcher_dataset_query* and *data_dispatcher_project_id*
-		</label>
-	</center>
+<center>
+	<img name="Campaign_Editor_2" src="https://github.com/fermitools/poms/wiki/images/data_dispatcher_settings.png">
+	<label style="font-size: 12px;" for="Campaign_Editor_2">
+		<br>
+		<b>Figure 2</b>: Data Dispatcher Settings Editor
+	</label>
+</center>
