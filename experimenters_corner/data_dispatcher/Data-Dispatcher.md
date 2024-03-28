@@ -21,12 +21,12 @@
 
 * Ensure Rucio is set up for your experiment to define the physical location of files.
 * Experimenters need to have accounts on Metacat:
-	* Provide the[POMS Admin](mailto:ltrestka@fnal.gov) with the Metacat server URL and auth server URL, which will be utilized by POMS.
+	* Provide the [POMS Admin](mailto:ltrestka@fnal.gov) with the Metacat server URL and auth server URL, which will be utilized by POMS.
 	* Your Metacat server should either have an account with admin privileges for POMS, or you should create a group for POMS which every experimenter should be a part of (can be segregated based on analysis/production roles).
 	* For transitioning to Data Dispatcher on POMS, reach out to the  [POMS Admin](mailto:ltrestka@fnal.gov) for onboarding your experiment/group.
 
 ## Instructions for Setting Up and Using Data Dispatcher on POMS:
- * [Environment Setup](https://github.com/fermitools/poms/wiki/index.html)
- * [Poms Campaign Setup](https://github.com/fermitools/poms/wiki/index.html)
- * [Split Types and Data Dispatcher Fields](https://github.com/fermitools/poms/wiki/index.html)
- * [Tracking Submissions](https://github.com/fermitools/poms/wiki/index.html)
+ * [Environment Setup](https://github.com/fermitools/poms/wiki/Environment-Setup)
+ * [Campaign & Stage Setup](https://github.com/fermitools/poms/wiki/Data-Dispatcher-Campaign-Setup)
+ * [Data Dispatcher Fields & Split Types ](https://github.com/fermitools/poms/wiki/Split-Types-And-Data-Dispatcher-Fields)
+ * [Tracking Submissions](https://github.com/fermitools/poms/wiki/Tracking-Submissions)
