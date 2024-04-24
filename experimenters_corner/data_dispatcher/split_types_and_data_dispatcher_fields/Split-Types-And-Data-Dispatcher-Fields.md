@@ -1,6 +1,6 @@
 # Data Dispatcher Field Guide
 
-> ##*  Legend
+> ##  Legend
 > #### Field Names:
 > * **Bold**: Requires ONE and ONLY one, NOT both. (1 of the 2 fields)<br/>
 > * *Italic*: Hidden field generated and used ONLY by POMS.<br/>
