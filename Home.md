@@ -25,6 +25,7 @@ POMS is interfaced to the following systems:
 
 * ["Jobsub"](https://cdcvs.fnal.gov/redmine/projects/jobsub/wiki): a service that provides support for the job lifecycle enabling the management of jobs on distributed resources, such as the Grid.
 * ["SAM"](https://cdcvs.fnal.gov/redmine/projects/sam/wiki/User-Guide-for-SAM): the data handling system, to keep track of files, their meta-data and processing. 
+* ["Shrek"](https://github.com/fermitools/poms/wiki/Data-Dispatcher): a new data handling service which comprises of metacat, data-dispatcher, and rucio, now integrated with poms. 
 * ["FIFEmon"](https://landscape.fnal.gov/monitor): for monitoring.
 * ["FIFE_UTILS"](https://cdcvs.fnal.gov/redmine/projects/fife-utils/wiki)
 
