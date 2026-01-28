@@ -84,11 +84,11 @@ For campaigns with SAM, you when you click on [Edit] on the "sam settings" entry
 
 For campaigns using Data Dispatcher, when you click on [Edit] in the "data dispatcher settings" line, you get a popup with the following parameters you can change:
 
-* **Project ID**       existing project from which to get files
-* **Dataset Query**    query for file list to start a new project on launches
-* **Idle Timeout**     idle timeout for project
-* **Worker Timeout**   worker timeout for project
-* **Virual**          Mark project as "virtual" (ignores metacat replica status)
+* **Project ID**       existing project from which to get files -- use either this or one or more of the next 4 items.
+* **Dataset Query**    query for file list to start a new project when launching jobs
+* **Idle Timeout**     idle timeout for new projects
+* **Worker Timeout**   worker timeout for new projects
+* **Virual**          Mark project as "virtual" (ignores metacat replica status) for new projects
 * **Load Limit**  Passed to fife_wrap for "--data_dispatcher" file processing loop -- try to load this many files at once and hand them to one executable invocation
 * **Stage Methodology**   Recovery behavior -- can currently be:
   * Regular -- new project per job launch
