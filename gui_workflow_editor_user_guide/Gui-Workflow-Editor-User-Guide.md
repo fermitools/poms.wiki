@@ -88,8 +88,8 @@ For campaigns using Data Dispatcher, when you click on [Edit] in the "data dispa
 * **Dataset Query**    query for file list to start a new project on launches
 * **Idle Timeout**     idle timeout for project
 * **Worker Timeout**   worker timeout for project
-* **Virual **          Mark project as "virtual" (ignores metacat replica status)
-*** Load Limit**  Passed to fife_wrap for "--data_dispatcher" file processing loop -- try to load this many files at once and hand them to one executable invocation
+* **Virual**          Mark project as "virtual" (ignores metacat replica status)
+* **Load Limit**  Passed to fife_wrap for "--data_dispatcher" file processing loop -- try to load this many files at once and hand them to one executable invocation
 * **Stage Methodology**   Recovery behavior -- can currently be:
   * Regular -- new project per job launch
   * OneP -- Use the same data_dispatcher project to recover files not marked permanently failed
