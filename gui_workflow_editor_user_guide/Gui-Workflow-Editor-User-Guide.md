@@ -84,21 +84,15 @@ For campaigns with SAM, you when you click on [Edit] on the "sam settings" entry
 
 For campaigns using Data Dispatcher, when you click on [Edit] in the "data dispatcher settings" line, you get a popup with the following parameters you can change:
 
-<pre>
-Either:
-    Project ID       existing project from which to get files
-Or
-    Dataset Query    query for file list to start a new project on launches
-    Idle Timeout     idle timeout for project
-    Worker Timeout   worker timeout for project
-    Virual           Mark project as "virtual" (ignores metacat replica status)
-
-Load Limit  Passed to fife_wrap for "--data_dispatcher" file procesing loop -- try
-            to load this many files at once and hand them to one executable invocation
-Stage Methodology    Recovery behavior -- can currently be:
-   Regular -- new project per job launch
-   OneP -- Use the same data_dispatcher project and mark failed files as idle
-Recovery Mode
-   Standard
-   Aggressive -- seems to be ignored?
-</pre> 
+* **Project ID**       existing project from which to get files
+* **Dataset Query**    query for file list to start a new project on launches
+* **Idle Timeout**     idle timeout for project
+* **Worker Timeout**   worker timeout for project
+* **Virual **          Mark project as "virtual" (ignores metacat replica status)
+*** Load Limit**  Passed to fife_wrap for "--data_dispatcher" file processing loop -- try to load this many files at once and hand them to one executable invocation
+* **Stage Methodology**   Recovery behavior -- can currently be:
+  * Regular -- new project per job launch
+  * OneP -- Use the same data_dispatcher project to recover files not marked permanently failed
+* **Recovery Mode** can be either
+  * Standard
+  * Aggressive 
