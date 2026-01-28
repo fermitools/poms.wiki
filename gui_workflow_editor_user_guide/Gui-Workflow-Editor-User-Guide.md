@@ -64,3 +64,41 @@ You have
 * click the [grid icon] again to close the form
 * Click Save
 * you can click the individual stage [grid icon] to open/close the form to make sure they havent overridden it
+
+## Changing Data Management parameters
+
+A POMS campaign can be configured to use either SAM or Data Dispatcher data management systems; you can also use the SAM option
+for campaigns that don't really use a data management system.  You can select which one by 
+* double clicking on the oval Campaign bubble, 
+* clicking the [Edit] button on the "data handling service" entry, and 
+* choosing either SAM or Data Dispatcher in the pulldown, followed by 
+* clicking Accept and then 
+* clicking [Save] for the overall campaign.   
+When the save completes, you can fill in default data management parameters in the oval Campaign, or in specific campaign stages, by double clicking on the appropriate icon, as below. 
+
+### Changing SAM parameters
+
+For campaigns with SAM, you when you click on [Edit] on the "sam settings" entry, you only have one parameter to set, the "SAM dataset or split data", which is usually the name of a SAM dataset the campaign stage should process; If you are using a dataset split type, this dataset name is the dataset to be split,(although some split types actually take other data, such as a SAM project id, etc. which you would also put in here.)  There are not otherwise many parameters to fill in here, because the SAM setup expects the job launch scripts to actually start SAM projects, and POMS does not do it for them. 
+
+### Changing Data Dispatcher parameters 
+
+For campaigns using Data Dispatcher, when you click on [Edit] in the "data dispatcher settings" line, you get a popup with the following parameters you can change:
+
+<pre>
+Either:
+    Project ID       existing project from which to get files
+Or
+    Dataset Query    query for file list to start a new project on launches
+    Idle Timeout     idle timeout for project
+    Worker Timeout   worker timeout for project
+    Virual           Mark project as "virtual" (ignores metacat replica status)
+
+Load Limit  Passed to fife_wrap for "--data_dispatcher" file procesing loop -- try
+            to load this many files at once and hand them to one executable invocation
+Stage Methodology    Recovery behavior -- can currently be:
+   Regular -- new project per job launch
+   OneP -- Use the same data_dispatcher project and mark failed files as idle
+Recovery Mode
+   Standard
+   Aggressive -- seems to be ignored?
+</pre> 
